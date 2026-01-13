@@ -1,0 +1,6 @@
+def change_domain(email, domain):
+    if "@" in email == True:
+        sP_email = email.split("@")
+        sP_email = sP_email.insert(1,"@")
+        sP_email = sP_email.insert(3,domain)
+        return sP_email.join
